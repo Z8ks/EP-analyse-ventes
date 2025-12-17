@@ -1,0 +1,12 @@
+# Fichiers Excel generes 
+*.xlsx 
+*.xls 
+# Images generees 
+*.png 
+*.jpg 
+# Python 
+__pycache__/ 
+*.pyc 
+# Dossiers de sortie 
+Rapports/ 
+Dashboard/ 
